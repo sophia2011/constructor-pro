@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+# Descomenta las siguientes SOLO si vas a conectar Google Sheets en producción:
+# st-gsheets-connection
+# gspread
